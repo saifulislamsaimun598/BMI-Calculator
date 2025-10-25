@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(184, 196, 208);
+    font-family: "poppins";
+}
+.suii{
+    text-align: center;
+    margin-top: 200px;
+    background: lightsteelblue;
+
+}
+button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: lightseagreen;
+    color: #ffffff ;
+    border: none;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+.input{
+    font-size:20px;
+    margin-top: 20px;
+}
+.results{
+        text-align: center;
+     margin-top: 80px;
+    background: lightsteelblue;
+
+}
+h4{
+    color: rgb(4, 93, 120);
+    font-size: 20px;
+    font-weight: 700;
+}
+p{
+    color: rgb(183, 104, 51);
+    font-size: 20px;
+}
